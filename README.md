@@ -29,6 +29,3 @@ MSc AI Dissertation, University of West London, 2024 | Grade: 75 - Distinction
 
 ## Impact
 Provides evidence for early-warning systems in universities to reduce dropout rates.
-
-## Full Thesis
-See Mehrunnisa Shaikh Dissertation.docx.pdf
